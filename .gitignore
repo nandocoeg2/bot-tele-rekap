@@ -1,0 +1,23 @@
+# Kredensial dan File Sensitif
+client_secret.json
+credentials.json
+token.json
+config.py
+
+# Database Lokal
+user_data.db
+
+# Direktori Unduhan Sementara
+downloads/
+
+# File dan Direktori Python
+__pycache__/
+*.pyc
+
+# Lingkungan Virtual
+venv/
+.venv/
+
+# File spesifik OS
+.DS_Store
+Thumbs.db
